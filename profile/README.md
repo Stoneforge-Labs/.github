@@ -20,6 +20,7 @@ Stoneforge Labs is an independent open-source technology lab focused on practica
 
 Current work spans:
 
+- applied physics, acoustic-spin sensing, and hardware instrumentation;
 - local and self-hosted AI infrastructure;
 - model serving and evaluation;
 - tool and CLI interoperability;
@@ -35,6 +36,7 @@ The goal is straightforward: publish work that is useful to builders, clear abou
 
 | Project | Focus | What it provides |
 |---|---|---|
+| **[Hybrid ULF-NMR](https://www.thequietmargin.org/stories/can-sound-guide-spin-testing-a-hybrid-ultra-low-field-nmr-design/)** | Applied physics & quantum magnetometry | Clean-sheet specification pairing 50 MSPS raw-RF ultrasound with a 2.00 µT Rubidium-87 OPM, Curie-law signal budget, and blind-phantom failure gates. |
 | **[Rafa](https://github.com/Stoneforge-Labs/Rafa)** | Governed cinematic & virtual-production operating system | Company requirements, engineering architecture, operating playbooks, stage gates, investor planning, security, rights, compliance, and implementation guidance. |
 | **[Gemma Rig](https://github.com/Stoneforge-Labs/gemma-rig)** | Local Gemma serving, evaluation, and agent workflows | Measured serving and evaluation work using a single RTX 5090, with practical results and reproducible experimentation. |
 | **[Gemma Gateway](https://github.com/Stoneforge-Labs/gemma-gateway)** | Local-model interoperability | Runs the upstream Gemini CLI against local vLLM models without requiring patches to the CLI. |
